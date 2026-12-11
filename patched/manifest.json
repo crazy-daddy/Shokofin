@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "5216ccbf-d24a-4eb3-8a7e-7da4230b7052",
+    "name": "Shoko",
+    "description": "A Jellyfin plugin to integrate [Jellyfin](https://jellyfin.org/docs/) with [Shoko Server](https://shokoanime.com/downloads/shoko-server/).\n## Read this before installing\n**This plugin requires that you have already set up and are using Shoko Server**, and that the files you intend to include in Jellyfin are **indexed** (and optionally managed) by Shoko Server. **Otherwise, the plugin won't be able to provide metadata for your files**, since there is no metadata to find for them.\n",
+    "overview": "Manage your anime from Jellyfin using metadata from Shoko",
+    "owner": "crazy-daddy",
+    "category": "Anime",
+    "imageUrl": "https://raw.githubusercontent.com/ShokoAnime/Shokofin/metadata/banner.png",
+    "versions": [
+      {
+        "version": "6.1.1.9012",
+        "changelog": "Unofficial build for Jellyfin **12.y.z**: Shokofin 6.1.1 plus the library scan fixes from ShokoAnime/Shokofin#119 and two follow-ups.\n\nSee the [release notes](https://github.com/crazy-daddy/Shokofin/releases/tag/v6.1.1-scanfix.1) for more info.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/crazy-daddy/Shokofin/releases/download/v6.1.1-scanfix.1/shoko_6.1.1-scanfix.1_for_12.y.z.zip",
+        "checksum": "a5478e6af26c8b83a78718dba5e0814a",
+        "timestamp": "2026-12-11T15:45:25Z"
+      }
+    ]
+  }
+]
